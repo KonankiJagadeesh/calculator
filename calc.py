@@ -60,4 +60,5 @@ for b in buttons:
         r+=1
 tk.Button(root,text="C",command=clear,font=("Segoe UI",21),width=22,height=2,bd=0,fg="white",bg="#3c00ff").grid(row=r,column=c, columnspan=4, pady=8)
     
+
 root.mainloop()
